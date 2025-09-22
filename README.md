@@ -4,12 +4,14 @@
 This project explores the COVID-19 Open Research Dataset (CORD-19) metadata, focusing on data cleaning, exploration, visualization, and interactive analysis.
 The dataset (metadata.csv) contains bibliographic information about research papers related to COVID-19 and related coronaviruses, including details such as titles, authors, journals, publication dates, abstracts, and sources.
 
+This is poject is a partial fulfilment of the Power Learn Project (PLP) requirement after the eight (8) week comprehensive class session of the July Cohort, moving into the specalization phase.
+
 ## 📂 Dataset Information
 ✅ Source: CORD-19 Dataset
+
 ✅ File used: metadata.csv
 
-## 🧑‍💻Technologies Used
-#### Frontend:
+## 🧑‍💻Libraries Used
 - Pandas
 - Matplotlib
 - streamlit
